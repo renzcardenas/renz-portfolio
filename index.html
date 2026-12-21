@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renz Brian C. Cardenas // Portfolio</title>
+<meta name="description" content="Portfolio of Renz Brian C. Cardenas: Computer Engineering student, web developer and trading moderator applicant.">
+<style>
+:root{--bg:#07060d;--panel:#100d1c;--line:#2a2145;--cy:#00f0ff;--mg:#ff2bd6;--yl:#fcee0a;--tx:#d9d6ee;--mut:#8a84ab}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Courier New",Consolas,monospace;line-height:1.6;
+background-image:linear-gradient(rgba(0,240,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.04) 1px,transparent 1px);background-size:36px 36px}
+a{color:var(--cy)}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:18px;flex-wrap:wrap;justify-content:center;padding:12px;background:rgba(7,6,13,.92);border-bottom:1px solid var(--line)}
+nav a{text-decoration:none;font-size:13px;letter-spacing:2px;color:var(--mut)}
+nav a:hover{color:var(--yl)}
+section,header{max-width:960px;margin:0 auto;padding:44px 20px}
+.tag{color:var(--mg);letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(30px,7vw,58px);margin:8px 0;color:#fff;text-shadow:2px 0 var(--mg),-2px 0 var(--cy);letter-spacing:1px}
+h2{font-size:22px;letter-spacing:3px;color:var(--cy);margin:0 0 18px;text-transform:uppercase}
+h2::before{content:"// ";color:var(--mg)}
+.role{color:var(--yl);font-size:15px;letter-spacing:1px}
+.btns{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--cy);color:var(--cy);text-decoration:none;font-size:13px;letter-spacing:2px;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.btn:hover,.btn.pri{background:var(--cy);color:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--mg);padding:16px}
+.card h3{margin:0 0 6px;color:#fff;font-size:17px}
+.card .st{font-size:11px;letter-spacing:2px;color:var(--yl)}
+.chips span{display:inline-block;margin:6px 6px 0 0;padding:2px 8px;border:1px solid var(--line);font-size:12px;color:var(--cy)}
+.shot{margin:10px 0;border:1px dashed var(--line);min-height:90px;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:12px;text-align:center;padding:6px}
+.shot img{max-width:100%;display:block}
+ul{padding-left:18px;margin:0}
+li{margin:5px 0}
+.calc{background:var(--panel);border:1px solid var(--cy);padding:18px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.side{border:1px solid var(--line);padding:12px}
+.side h4{margin:0 0 8px;color:var(--yl);letter-spacing:2px;font-size:13px}
+select,button{font-family:inherit;font-size:13px;background:#0b0916;color:var(--tx);border:1px solid var(--line);padding:8px}
+select{width:calc(100% - 70px)}
+button{cursor:pointer;color:var(--cy);border-color:var(--cy)}
+button:hover{background:var(--cy);color:#000}
+.row{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.row button{padding:0 8px}
+.tot{margin-top:10px;color:#fff}
+#res{margin-top:16px;padding:14px;border:1px solid var(--mg);text-align:center;letter-spacing:1px}
+.ok{color:#39ff88}.warn{color:var(--yl)}
+.note{color:var(--mut);font-size:12px;margin-top:10px}
+.hide{display:none}
+textarea{width:100%;min-height:80px;background:#0b0916;color:var(--tx);border:1px solid var(--line);font-family:inherit;font-size:12px;padding:8px}
+.shots img{width:100%;border:1px solid var(--line);margin-top:8px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:30px 20px 50px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#terminal">TRADE TERMINAL</a><a href="#experience">EXPERIENCE</a><a href="#skills">SKILLS</a><a href="#contact">CONTACT</a>
+</nav>
+
+<header>
+<div class="tag">NIGHT CITY // PORTFOLIO v1.0</div>
+<h1>RENZ BRIAN C. CARDENAS</h1>
+<div class="role">Trading Moderator / Value Team Applicant &nbsp;|&nbsp; 2nd-Year Computer Engineering Student &nbsp;|&nbsp; Web Developer</div>
+<p>I keep trades fair, spot scams, and build tools that help players check what their items are worth.</p>
+<div class="btns">
+<a class="btn pri" href="#projects">VIEW PROJECTS</a>
+<a class="btn" href="Renz_Cardenas_Resume_v2.png" target="_blank" rel="noopener">RESUME</a>
+<a class="btn" href="#contact">CONTACT</a>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>I&rsquo;m a Computer Engineering student at Dr. Yanga&rsquo;s Colleges and an active trader in Roblox trading communities. In one week I dealt with 100+ players, which taught me how value lists work, how to spot lowballs and scams, and how to write clear reports for moderators. I want to join a trading or value team so I can help keep trades fair and the community growing.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card">
+<div class="st">GROUP SCHOOL PROJECT // MODULE 02</div>
+<h3>Employee Management Website</h3>
+<p>Payroll Studio for a fish product retailing business. My module handles employee records: registering employees, assigning their type (Production or Packaging), creating their login credentials, and searching, viewing, editing, deactivating or deleting records. Passwords are stored as secure hashes.</p>
+<div class="shots">
+<img src="assets/employee-login.png" alt="Employee Management sign-in page">
+<img src="assets/employee-dashboard.png" alt="Employee management dashboard with registration form and employee list (names blurred)">
+</div>
+<div class="chips"><span>HTML</span><span>CSS</span><span>PHP</span><span>Database</span></div>
+<p class="note">Names blurred in the screenshots. Live demo available on request.</p>
+<div class="st" style="margin-top:12px">DEMO VIDEO // 2 MIN</div>
+<video controls preload="metadata" style="width:100%;margin-top:8px;border:1px solid var(--line)" src="assets/demo.mp4">Your browser can&rsquo;t play this video.</video>
+<p class="note">Walkthrough: registering an employee with input validation, searching, viewing, editing and the live employee count.</p>
+</div>
+<div class="card">
+<div class="st">LIVE DEMO BELOW</div>
+<h3>Trade Terminal</h3>
+<p>A trade calculator that adds up both sides of a trade and says whether it is fair. Item values live in one list, so any game&rsquo;s cyberware can be plugged in.</p>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+<p class="note">Sample data. Replace it with a game&rsquo;s official values.</p>
+</div>
+<div class="card">
+<div class="st">PLANNED</div>
+<h3>Value List &amp; Demand Tracker</h3>
+<p>A value-list website with community polls to track demand and help decide when a value should change.</p>
+<div class="chips"><span>Planned</span><span>Polls</span><span>Value history</span></div>
+</div>
+</div>
+</section>
+
+<section id="terminal">
+<h2>Trade Terminal (demo)</h2>
+<div class="calc">
+<div class="cols">
+<div class="side"><h4>01 // YOUR OFFER</h4>
+<select id="selA"></select> <button onclick="add('A')">+ ADD</button>
+<div id="listA"></div><div class="tot">TOTAL: <b id="totA">0</b> eddies</div></div>
+<div class="side"><h4>02 // THEIR OFFER</h4>
+<select id="selB"></select> <button onclick="add('B')">+ ADD</button>
+<div id="listB"></div><div class="tot">TOTAL: <b id="totB">0</b> eddies</div></div>
+</div>
+<div id="res">ADD ITEMS TO BOTH SIDES TO COMPARE</div>
+<p style="text-align:center"><button onclick="resetAll()">RESET TRADE</button></p>
+<details><summary class="note">Load your own item list</summary>
+<p class="note">One item per line as: Name, value. Example: Reflex Arm, 350000</p>
+<textarea id="custom" placeholder="Reflex Arm, 350000&#10;Flamethrower, 2000000"></textarea>
+<p><button onclick="loadCustom()">LOAD ITEMS</button></p></details>
+<p class="note">Sample items and values for demonstration only. A trade within 10% counts as fair. The comparison is value-only and does not account for demand.</p>
+</div>
+</section>
+
+<section id="experience">
+<h2>Trading Experience</h2>
+<div class="card">
+<h3>Independent Trader &amp; Shop Owner</h3>
+<div class="st">ROBLOX CYBERPUNK GAME COMMUNITY // 2026</div>
+<ul>
+<li>Dealt with 100+ players in the span of a week, handling buy, sell and trade requests.</li>
+<li>Priced offers using community value lists, checking demand and item stability.</li>
+<li>Declined unsafe trades, such as lowballs and players with no vouches asking me to go first.</li>
+<li>Reported a scam to a senior moderator with a detailed, step-by-step account.</li>
+<li>Wrote ads and a trading-service contract covering agreed values, delivery deadlines and refund terms.</li>
+<li>Ran giveaways and helped newer players.</li>
+</ul>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills &amp; Certifications</h2>
+<div class="grid">
+<div class="card"><h3>Skills</h3><ul>
+<li>Trade value checking and scam detection</li><li>Clear incident reporting</li><li>Communication and teamwork</li><li>HTML, CSS, JavaScript basics</li><li>Microsoft Word, Excel, PowerPoint</li></ul></div>
+<div class="card"><h3>Certifications</h3><ul>
+<li>Installing and Configuring Computer Systems, TESDA (Apr 2026)</li><li>Introduction to CSS, TESDA (Apr 2026)</li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Open to a trading moderator or value team role. Available daily, 12 PM to 8 PM (PHT).</p>
+<div class="btns">
+<a class="btn pri" href="mailto:renzcardenasbrian@gmail.com">EMAIL ME</a>
+<a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GITHUB</a>
+</div>
+</section>
+
+<footer>&copy; 2026 Renz Brian C. Cardenas // Portfolio built with help from Claude</footer>
+
+<script>
+/* Sample data. Replace with the game's own cyberware and values (in eddies). */
+let ITEMS=[
+{n:"Neural Booster Mk1",v:120000},{n:"Reflex Arm Mk1",v:350000},{n:"Optic Scanner",v:500000},
+{n:"Smart Link",v:900000},{n:"Time Dilator",v:2500000},{n:"Ghost Step Legs",v:1500000},
+{n:"Plated Torso",v:4000000},{n:"Overclock Core",v:7500000}
+];
+const sides={A:[],B:[]};
+const fmt=x=>x.toLocaleString("en-US");
+function fillSelects(){["A","B"].forEach(s=>{const el=document.getElementById("sel"+s);el.textContent="";
+ITEMS.forEach((it,i)=>{const o=document.createElement("option");o.value=i;o.textContent=it.n+" ("+fmt(it.v)+")";el.appendChild(o);});});}
+function loadCustom(){const out=[];document.getElementById("custom").value.split("\n").forEach(l=>{const k=l.lastIndexOf(",");if(k<1)return;const n=l.slice(0,k).trim(),v=Number(l.slice(k+1).replace(/[^0-9.]/g,""));if(n&&v>0)out.push({n:n,v:v});});
+if(!out.length)return;ITEMS=out;sides.A=[];sides.B=[];fillSelects();draw();}
+fillSelects();
+function add(s){const i=+document.getElementById("sel"+s).value;sides[s].push(i);draw();}
+function del(s,k){sides[s].splice(k,1);draw();}
+function resetAll(){sides.A=[];sides.B=[];draw();}
+function draw(){
+const t={};
+["A","B"].forEach(s=>{const box=document.getElementById("list"+s);box.textContent="";t[s]=0;
+sides[s].forEach((i,k)=>{t[s]+=ITEMS[i].v;
+const r=document.createElement("div");r.className="row";
+const a=document.createElement("span");a.textContent=ITEMS[i].n+" - "+fmt(ITEMS[i].v);
+const b=document.createElement("button");b.textContent="x";b.onclick=()=>del(s,k);
+r.appendChild(a);r.appendChild(b);box.appendChild(r);});
+document.getElementById("tot"+s).textContent=fmt(t[s]);});
+const res=document.getElementById("res");
+if(!sides.A.length||!sides.B.length){res.className="";res.textContent="ADD ITEMS TO BOTH SIDES TO COMPARE";return;}
+const d=t.A-t.B,hi=Math.max(t.A,t.B),pct=Math.abs(d)/hi*100;
+if(pct<=10){res.className="ok";res.textContent="FAIR TRADE (difference "+pct.toFixed(1)+"%)";}
+else if(d>0){res.className="warn";res.textContent="YOU ARE OVERPAYING BY "+fmt(d)+" eddies ("+pct.toFixed(1)+"%)";}
+else{res.className="warn";res.textContent="THEY ARE OVERPAYING BY "+fmt(-d)+" eddies ("+pct.toFixed(1)+"%)";}
+}
+draw();
+</script>
+</body>
+</html>
